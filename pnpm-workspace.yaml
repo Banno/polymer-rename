@@ -1,0 +1,7 @@
+# Wait 5 days (7200 min) before resolving newly published public packages;
+# exclude internal scopes so fresh internal publishes install immediately.
+minimumReleaseAge: 7200
+minimumReleaseAgeExclude:
+  - '@banno/*'
+  - '@jack-henry/*'
+  - '@jkhy/*'

@@ -21,9 +21,11 @@ jobs:
         with:
           node-version: 24
           registry-url: https://registry.npmjs.org/
+      - name: Enable pnpm via Corepack
+        run: corepack enable pnpm
       - name: Install packages
-        run: YARN_ENABLE_COLORS=true yarn install
+        run: pnpm install --frozen-lockfile
       - name: Publish packages to npm
         run: |
-          npm --version
-          npm publish
+          pnpm --version
+          pnpm publish
