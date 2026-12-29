@@ -24,8 +24,8 @@ jobs:
       - name: Enable pnpm via Corepack
         run: corepack enable pnpm
       - name: Install packages
-        run: pnpm install --frozen-lockfile
+        run: pnpm install --frozen-lockfile --ignore-scripts
       - name: Publish packages to npm
         run: |
           pnpm --version
-          pnpm publish
+          pnpm publish --provenance
