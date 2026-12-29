@@ -29,9 +29,6 @@ importers:
       string-replace-source-map:
         specifier: 1.3.x
         version: 1.3.1
-      tree-walk:
-        specifier: github:chadkillingsworth/tree-walk#add-walk
-        version: https://codeload.github.com/chadkillingsworth/tree-walk/tar.gz/63cb425c8a59b5057b52a0c788be22fc097783d6
       vscode-uri:
         specifier: 1.x
         version: 1.0.8
@@ -771,10 +768,6 @@ packages:
   tr46@1.0.1:
     resolution: {integrity: sha512-dTpowEjclQ7Kgx5SdBkqRzVhERQXov8/l9Ft9dVM9fmg0W0KQSVaXX9T4i6twCPNtYiZM53lpSSUAwJbFPOHxA==}
 
-  tree-walk@https://codeload.github.com/chadkillingsworth/tree-walk/tar.gz/63cb425c8a59b5057b52a0c788be22fc097783d6:
-    resolution: {gitHosted: true, integrity: sha512-cIdw1qeXxwpHoDZQQcWthnppjnV251KBCzI3BVwyjghFlCdsU80HDVB6u8vHWwkPE6rR9Dw4sRTG9RUkRee3WQ==, tarball: https://codeload.github.com/chadkillingsworth/tree-walk/tar.gz/63cb425c8a59b5057b52a0c788be22fc097783d6}
-    version: 0.3.0
-
   type-check@0.3.2:
     resolution: {integrity: sha512-ZCmOJdvOWDBYJlzAoFkC+Q0+bUyEOS1ltgp1MGU03fqHG+dbi9tBFU2Rd9QKiDZFAYrhPh2JUf7rZRIuHRKtOg==}
     engines: {node: '>= 0.8.0'}
@@ -792,9 +785,6 @@ packages:
 
   uri-js@4.4.1:
     resolution: {integrity: sha512-7rKUyy33Q1yc98pQ1DAmLtwX109F7TIfWlW1Ydo8Wl1ii1SeHieeh0HHfPeL2fMXK6z0s8ecKs9frCuLJvndBg==}
-
-  util-extend@1.0.3:
-    resolution: {integrity: sha512-mLs5zAK+ctllYBj+iAQvlDCwoxU/WDOUaJkcFudeiAX6OajC6BKXJUa9a+tbtkC11dz2Ufb7h0lyvIOVn4LADA==}
 
   v8-compile-cache@2.4.0:
     resolution: {integrity: sha512-ocyWc3bAHBB/guyqJQVI5o4BZkPhznPYUG2ea80Gond/BgNWpap8TOmLSeeQG7bnh2KMISxskdADG59j7zruhw==}
@@ -1575,10 +1565,6 @@ snapshots:
     dependencies:
       punycode: 2.3.1
 
-  tree-walk@https://codeload.github.com/chadkillingsworth/tree-walk/tar.gz/63cb425c8a59b5057b52a0c788be22fc097783d6:
-    dependencies:
-      util-extend: 1.0.3
-
   type-check@0.3.2:
     dependencies:
       prelude-ls: 1.1.2
@@ -1594,8 +1580,6 @@ snapshots:
   uri-js@4.4.1:
     dependencies:
       punycode: 2.3.1
-
-  util-extend@1.0.3: {}
 
   v8-compile-cache@2.4.0: {}
 
