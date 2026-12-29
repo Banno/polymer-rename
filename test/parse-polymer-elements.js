@@ -260,6 +260,16 @@ describe('parse polymer elements', function() {
   });
 
   describe('dom-repeat', () => {
+    it('without items does not pop the root scope', function () {
+      return getPolymerElementInfo('foo-bar',
+          '<template is="dom-repeat"></template><div data-foo="{{bar}}"></div>',
+          {bar: true})
+          .then(results => {
+            expect(results.warnings.length).to.be.equal(1);
+            expect(results.output).to.contain('this.bar');
+          });
+    });
+
     it('basic usage', function () {
       return getPolymerElementInfo('foo-bar',
           '<template is="dom-repeat" items="[[bar]]">[[item.foo]] - [[index]]</template>',
