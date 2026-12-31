@@ -5,3 +5,8 @@ minimumReleaseAgeExclude:
   - '@banno/*'
   - '@jack-henry/*'
   - '@jkhy/*'
+# mocha 12 (latest) still asks for glob ^13 and minimatch ^10, which have open advisories
+# (GHSA-qxr8-q827-836c, GHSA-c859-jr93-m5j4, GHSA-g3hv-75wg-m249). Lift them to the patched majors.
+overrides:
+  glob@>=13.0.5 <14.0.6: ^14.0.6
+  minimatch@>=7.0.0 <11.0.8: ^11.0.8
